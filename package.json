@@ -1,0 +1,24 @@
+{
+  "name": "heedline",
+  "version": "1.0.0",
+  "description": "Heedline: National Weather Service alerts in the FCC's official multilingual emergency alert templates, explained in plain English, with an audit of the templates.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "heedline": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint .",
+    "serve": "node src/server.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.1"
+  }
+}
