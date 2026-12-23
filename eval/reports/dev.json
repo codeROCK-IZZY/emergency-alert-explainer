@@ -1,0 +1,404 @@
+{
+ "split": "dev",
+ "alerts": 3946,
+ "time": {
+  "with_truth": 2344,
+  "heedline": 1854,
+  "expires_baseline": 475,
+  "misses": [
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.002.2",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT WEDNESDAY NIGHT TO 9 AM AKST THURSDAY... ...SMALL CR",
+    "truth": "2026-12-16T03:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-09:00",
+    "ends": "2026-12-16T06:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.004.2",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 9 AM AKST THURSDAY... ...SMALL CRAFT ADVISORY WILL EXPIRE AT 6 PM AKST THIS EVENING",
+    "truth": "2026-12-16T03:00:00.000Z",
+    "heedline": "2026-12-17T09:00:00-09:00",
+    "ends": "2026-12-17T09:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.003.3",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 3 PM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT WEDNESDAY NIGHT TO 9 AM AKST THURSDAY... ...SMALL CR",
+    "truth": "2026-12-16T03:00:00.000Z",
+    "heedline": "2026-12-17T09:00:00-09:00",
+    "ends": "2026-12-17T09:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.006.2",
+    "event": "Gale Warning",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 9 PM AKST THIS EVENING... ...GALE WARNING REMAINS IN EFFECT FROM 9 PM THIS EVENING TO 6 AM AKST WEDNESDAY... ...GAL",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-09:00",
+    "ends": "2026-12-16T06:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.005.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL MIDNIGHT AKST TONIGHT... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT TONIGHT TO 6 AM AKST WEDNESDAY... ...GALE ",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T00:00:00-09:00",
+    "ends": "2026-12-16T00:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.010.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM 6 AM WEDNESDAY TO 9 AM AKST THURSDAY",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-09:00",
+    "ends": "2026-12-16T06:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.007.2",
+    "event": "Gale Warning",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM 6 AM TO 3 PM AKST WEDNESDAY... ...GALE WARNING REMAIN",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T15:00:00-09:00",
+    "ends": "2026-12-16T15:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.007.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM 6 AM TO 3 PM AKST WEDNESDAY... ...GALE WARNING REMAIN",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-09:00",
+    "ends": "2026-12-16T06:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.008.1",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 3 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT WEDNESDAY NIGHT TO 9 AM AKST THURSDAY",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T03:00:00-09:00",
+    "ends": "2026-12-16T03:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.003.2",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 3 PM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT WEDNESDAY NIGHT TO 9 AM AKST THURSDAY... ...SMALL CR",
+    "truth": "2026-12-16T03:00:00.000Z",
+    "heedline": "2026-12-16T15:00:00-09:00",
+    "ends": "2026-12-16T15:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.002.3",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT WEDNESDAY NIGHT TO 9 AM AKST THURSDAY... ...SMALL CR",
+    "truth": "2026-12-16T03:00:00.000Z",
+    "heedline": "2026-12-17T09:00:00-09:00",
+    "ends": "2026-12-17T09:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.005.2",
+    "event": "Gale Warning",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL MIDNIGHT AKST TONIGHT... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT TONIGHT TO 6 AM AKST WEDNESDAY... ...GALE ",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-09:00",
+    "ends": "2026-12-16T06:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.006.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 9 PM AKST THIS EVENING... ...GALE WARNING REMAINS IN EFFECT FROM 9 PM THIS EVENING TO 6 AM AKST WEDNESDAY... ...GAL",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-15T21:00:00-09:00",
+    "ends": "2026-12-15T21:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.001.2",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM 3 AM TO 9 AM AKST THURSDAY... ...SMALL CRAFT ADVISORY WILL EX",
+    "truth": "2026-12-16T03:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-09:00",
+    "ends": "2026-12-16T06:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.013.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM MIDNIGHT TONIGHT TO 3 PM AKST WEDNESDAY... ...SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM MIDNIGHT WEDNESDAY NIGHT T",
+    "truth": "2026-12-17T15:00:00.000Z",
+    "heedline": "2026-12-16T15:00:00-09:00",
+    "ends": "2026-12-16T15:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.012.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 9 AM AKST WEDNESDAY... ...SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 9 PM WEDNESDAY TO 6 AM AKST THURSDAY",
+    "truth": "2026-12-17T15:00:00.000Z",
+    "heedline": "2026-12-16T09:00:00-09:00",
+    "ends": "2026-12-16T09:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.001.3",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM 3 AM TO 9 AM AKST THURSDAY... ...SMALL CRAFT ADVISORY WILL EX",
+    "truth": "2026-12-16T03:00:00.000Z",
+    "heedline": "2026-12-17T09:00:00-09:00",
+    "ends": "2026-12-17T09:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.009.1",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT WEDNESDAY NIGHT TO 9 AM AKST THURSDAY",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-09:00",
+    "ends": "2026-12-16T06:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.62b450af2d0f4528fdd9ce6c3d9426a0034b3dd3.011.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM MIDNIGHT TONIGHT TO 3 AM AKST THURSDAY... ...GALE WARNING REMAINS IN EFFECT FROM 3 AM TO 9 AM AKST THURSDAY",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-17T03:00:00-09:00",
+    "ends": "2026-12-17T03:00:00-09:00",
+    "expires": "2026-12-16T03:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.c6f4bcd9db374e0744b562438dc529ea761a30a2.001.1",
+    "event": "High Surf Advisory",
+    "text": "HIGH SURF ADVISORY IN EFFECT FROM 8 PM WEDNESDAY TO MIDNIGHT PST THURSDAY NIGHT",
+    "truth": "2026-12-17T08:00:00.000Z",
+    "heedline": "2026-12-18T00:00:00-08:00",
+    "ends": "2026-12-18T00:00:00-08:00",
+    "expires": "2026-12-16T02:15:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.c21d4e55917be28cd0d317c1462087be5ddf90f5.004.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 3 AM PST WEDNESDAY... ...SMALL CRAFT ADVISORY IN EFFECT FROM 3 PM WEDNESDAY TO 9 AM PST THURSDAY",
+    "truth": "2026-12-17T17:00:00.000Z",
+    "heedline": "2026-12-16T03:00:00-08:00",
+    "ends": "2026-12-16T03:00:00-08:00",
+    "expires": "2026-12-16T04:30:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.c21d4e55917be28cd0d317c1462087be5ddf90f5.001.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 3 AM PST WEDNESDAY... ...SMALL CRAFT ADVISORY IN EFFECT FROM 3 AM TO 9 AM PST THURSDAY",
+    "truth": "2026-12-17T17:00:00.000Z",
+    "heedline": "2026-12-16T03:00:00-08:00",
+    "ends": "2026-12-16T03:00:00-08:00",
+    "expires": "2026-12-16T04:30:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.c21d4e55917be28cd0d317c1462087be5ddf90f5.003.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 3 AM PST WEDNESDAY... ...SMALL CRAFT ADVISORY IN EFFECT FROM 3 AM TO 9 AM PST THURSDAY",
+    "truth": "2026-12-17T17:00:00.000Z",
+    "heedline": "2026-12-16T03:00:00-08:00",
+    "ends": "2026-12-16T03:00:00-08:00",
+    "expires": "2026-12-16T04:30:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.c21d4e55917be28cd0d317c1462087be5ddf90f5.002.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 3 AM PST WEDNESDAY... ...SMALL CRAFT ADVISORY IN EFFECT FROM 3 PM WEDNESDAY TO 3 AM PST THURSDAY",
+    "truth": "2026-12-17T11:00:00.000Z",
+    "heedline": "2026-12-16T03:00:00-08:00",
+    "ends": "2026-12-16T03:00:00-08:00",
+    "expires": "2026-12-16T04:30:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.9015ff8a6132aab6ad1b3f2bd2f33de6b2183344.003.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 6 AM PST WEDNESDAY... ...SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 10 PM WEDNESDAY TO 3 PM PST FRIDAY",
+    "truth": "2026-12-18T23:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-08:00",
+    "ends": "2026-12-16T06:00:00-08:00",
+    "expires": "2026-12-16T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.9015ff8a6132aab6ad1b3f2bd2f33de6b2183344.004.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 8 AM PST WEDNESDAY... ...SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 10 PM WEDNESDAY TO 3 PM PST FRIDAY",
+    "truth": "2026-12-18T23:00:00.000Z",
+    "heedline": "2026-12-16T08:00:00-08:00",
+    "ends": "2026-12-16T08:00:00-08:00",
+    "expires": "2026-12-16T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.9015ff8a6132aab6ad1b3f2bd2f33de6b2183344.001.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 6 AM PST WEDNESDAY... ...SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 10 PM WEDNESDAY TO 3 PM PST FRIDAY",
+    "truth": "2026-12-18T23:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-08:00",
+    "ends": "2026-12-16T06:00:00-08:00",
+    "expires": "2026-12-16T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.9015ff8a6132aab6ad1b3f2bd2f33de6b2183344.002.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 8 AM PST WEDNESDAY... ...SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 10 PM WEDNESDAY TO 3 PM PST FRIDAY",
+    "truth": "2026-12-18T23:00:00.000Z",
+    "heedline": "2026-12-16T08:00:00-08:00",
+    "ends": "2026-12-16T08:00:00-08:00",
+    "expires": "2026-12-16T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.be4b43963150f6ab0cccf1c4feb194a9e9041e13.001.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 7 AM WEDNESDAY TO MIDNIGHT EST WEDNESDAY NIGHT",
+    "truth": "2026-12-16T05:00:00.000Z",
+    "heedline": "2026-12-17T00:00:00-05:00",
+    "ends": "2026-12-17T00:00:00-05:00",
+    "expires": "2026-12-16T05:00:00-05:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.31cbfb64ca8a998b614228dabec79264abffea7d.001.1",
+    "event": "High Surf Advisory",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT FROM 8 PM WEDNESDAY TO MIDNIGHT PST THURSDAY NIGHT",
+    "truth": "2026-12-17T08:00:00.000Z",
+    "heedline": "2026-12-18T00:00:00-08:00",
+    "ends": "2026-12-18T00:00:00-08:00",
+    "expires": "2026-12-16T15:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.57e023495c494bf86f35a7cb5eef20c0e895e62b.001.3",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT WEDNESDAY NIGHT TO 9 AM AKST THURSDAY... ...SMALL CR",
+    "truth": "2026-12-16T06:00:00.000Z",
+    "heedline": "2026-12-17T09:00:00-09:00",
+    "ends": "2026-12-17T09:00:00-09:00",
+    "expires": "2026-12-16T05:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.57e023495c494bf86f35a7cb5eef20c0e895e62b.009.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM MIDNIGHT TONIGHT TO 3 AM AKST THURSDAY... ...GALE WARNING REMAINS IN EFFECT FROM 3 AM TO 9 AM AKST THURSDAY",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-17T03:00:00-09:00",
+    "ends": "2026-12-17T03:00:00-09:00",
+    "expires": "2026-12-16T05:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.57e023495c494bf86f35a7cb5eef20c0e895e62b.002.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL MIDNIGHT AKST TONIGHT... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT TONIGHT TO 6 AM AKST WEDNESDAY... ...GALE ",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T00:00:00-09:00",
+    "ends": "2026-12-16T00:00:00-09:00",
+    "expires": "2026-12-16T05:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.57e023495c494bf86f35a7cb5eef20c0e895e62b.002.2",
+    "event": "Gale Warning",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL MIDNIGHT AKST TONIGHT... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT TONIGHT TO 6 AM AKST WEDNESDAY... ...GALE ",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-09:00",
+    "ends": "2026-12-16T06:00:00-09:00",
+    "expires": "2026-12-16T05:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.57e023495c494bf86f35a7cb5eef20c0e895e62b.003.2",
+    "event": "Gale Warning",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM 6 AM TO 3 PM AKST WEDNESDAY... ...GALE WARNING REMAIN",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T15:00:00-09:00",
+    "ends": "2026-12-16T15:00:00-09:00",
+    "expires": "2026-12-16T05:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.57e023495c494bf86f35a7cb5eef20c0e895e62b.005.1",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 3 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT WEDNESDAY NIGHT TO 9 AM AKST THURSDAY",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T03:00:00-09:00",
+    "ends": "2026-12-16T03:00:00-09:00",
+    "expires": "2026-12-16T05:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.57e023495c494bf86f35a7cb5eef20c0e895e62b.003.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM 6 AM TO 3 PM AKST WEDNESDAY... ...GALE WARNING REMAIN",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-09:00",
+    "ends": "2026-12-16T06:00:00-09:00",
+    "expires": "2026-12-16T05:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.57e023495c494bf86f35a7cb5eef20c0e895e62b.012.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM MIDNIGHT TONIGHT TO 3 PM AKST WEDNESDAY... ...SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM MIDNIGHT WEDNESDAY NIGHT T",
+    "truth": "2026-12-17T15:00:00.000Z",
+    "heedline": "2026-12-16T15:00:00-09:00",
+    "ends": "2026-12-16T15:00:00-09:00",
+    "expires": "2026-12-16T05:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.57e023495c494bf86f35a7cb5eef20c0e895e62b.007.1",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 6 AM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM 3 AM TO 9 AM AKST THURSDAY",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T06:00:00-09:00",
+    "ends": "2026-12-16T06:00:00-09:00",
+    "expires": "2026-12-16T05:00:00-09:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.57e023495c494bf86f35a7cb5eef20c0e895e62b.006.1",
+    "event": "Gale Warning",
+    "text": "GALE WARNING REMAINS IN EFFECT UNTIL 3 PM AKST WEDNESDAY... ...GALE WARNING REMAINS IN EFFECT FROM MIDNIGHT WEDNESDAY NIGHT TO 9 AM AKST THURSDAY",
+    "truth": "2026-12-17T18:00:00.000Z",
+    "heedline": "2026-12-16T15:00:00-09:00",
+    "ends": "2026-12-16T15:00:00-09:00",
+    "expires": "2026-12-16T05:00:00-09:00"
+   }
+  ]
+ },
+ "wea": {
+  "n": 1,
+  "right": 1,
+  "misses": []
+ },
+ "level": {
+  "n": 6,
+  "right": 6,
+  "misses": []
+ },
+ "fills": {
+  "alerts": 48,
+  "renders": 720,
+  "complete": 720,
+  "problems": []
+ },
+ "sections": {
+  "structured": 2629,
+  "complete": 2629,
+  "misses": []
+ },
+ "by_template": {
+  "Snow Squall Warning": 43,
+  "Flash Flood Warning": 4,
+  "Tsunami Warning": 1
+ },
+ "summary": {
+  "time": "1854/2344 (79.1%); expires baseline 475/2344 (20.3%); no parseable time: 1602",
+  "wea": "1/1",
+  "level": "6/6",
+  "fills": "720/720 renders across 48 alerts",
+  "sections": "2629/2629"
+ }
+}

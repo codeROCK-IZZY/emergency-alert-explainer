@@ -1,0 +1,45 @@
+{
+ "events": 83396,
+ "by_significance": {
+  "warning": 48778,
+  "advisory": 27527,
+  "watch": 5951,
+  "statement": 1140
+ },
+ "by_template": {
+  "Tornado Warning": 3004,
+  "Flash Flood Warning": 5175,
+  "Snow Squall Warning": 316,
+  "Severe Thunderstorm Warning": 326,
+  "Dust Storm Warning": 350,
+  "Flash Flood Emergency": 55,
+  "Tornado Emergency": 10,
+  "Tsunami Warning": 3,
+  "Storm Surge Warning": 1
+ },
+ "warnings": {
+  "total": 48778,
+  "with_template": 9240
+ },
+ "all": {
+  "total": 83396,
+  "with_template": 9240
+ },
+ "top_without": {
+  "SV.W": 23108,
+  "FA.Y": 9571,
+  "SC.Y": 6673,
+  "MA.W": 5351,
+  "FL.W": 2787,
+  "GL.W": 2628,
+  "WW.Y": 2119,
+  "FG.Y": 1885,
+  "WI.Y": 1829,
+  "FA.W": 1446,
+  "SV.A": 1317,
+  "FW.W": 963,
+  "HT.Y": 962,
+  "FA.A": 843,
+  "CW.Y": 783
+ }
+}

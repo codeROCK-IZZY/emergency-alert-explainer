@@ -1,0 +1,182 @@
+{
+ "english_similarity": {
+  "Tornado Warning": 0.8879551820728291,
+  "Flash Flood Warning": 0.9540918163672655
+ },
+ "flags": [
+  {
+   "lang": "ar",
+   "template": "911 Outage Alert",
+   "check": "fields",
+   "detail": "[TIME]: 1 vs 0 in English"
+  },
+  {
+   "lang": "zh-Hans",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Flash Flood Emergency 0.96 (English 0.95); length 96% of the emergency text"
+  },
+  {
+   "lang": "zh-Hant",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Flash Flood Emergency 0.92 (English 0.95); length 97% of the emergency text"
+  },
+  {
+   "lang": "fr",
+   "template": "Severe Thunderstorm Warning",
+   "check": "numbers",
+   "detail": "missing 80"
+  },
+  {
+   "lang": "fr",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Flash Flood Emergency 0.99 (English 0.95); length 99% of the emergency text"
+  },
+  {
+   "lang": "de",
+   "template": "Severe Thunderstorm Warning",
+   "check": "numbers",
+   "detail": "missing 80"
+  },
+  {
+   "lang": "de",
+   "template": "Hazardous Materials Warning",
+   "check": "fields",
+   "detail": "[LOCATION]: 0 vs 2 in English"
+  },
+  {
+   "lang": "de",
+   "template": "Hazardous Materials Warning",
+   "check": "fields",
+   "detail": "[TIME]: 0 vs 1 in English"
+  },
+  {
+   "lang": "de",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Flash Flood Emergency 0.97 (English 0.95); length 100% of the emergency text"
+  },
+  {
+   "lang": "ht",
+   "template": "Fire Warning",
+   "check": "fields",
+   "detail": "[LOCATION]: 1 vs 2 in English"
+  },
+  {
+   "lang": "ht",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Flash Flood Emergency 0.87 (English 0.95); length 97% of the emergency text"
+  },
+  {
+   "lang": "hi",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Flash Flood Emergency 0.96 (English 0.95); length 97% of the emergency text"
+  },
+  {
+   "lang": "it",
+   "template": "Test Alert",
+   "check": "fields",
+   "detail": "[SENDING AGENCY]: 0 vs 1 in English"
+  },
+  {
+   "lang": "it",
+   "template": "Avalanche Warning",
+   "check": "fields",
+   "detail": "[LOCATION]: 1 vs 2 in English"
+  },
+  {
+   "lang": "it",
+   "template": "Fire Warning",
+   "check": "fields",
+   "detail": "[LOCATION]: 1 vs 2 in English"
+  },
+  {
+   "lang": "it",
+   "template": "Hazardous Materials Warning",
+   "check": "fields",
+   "detail": "[LOCATION]: 1 vs 2 in English"
+  },
+  {
+   "lang": "it",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Flash Flood Emergency 0.98 (English 0.95); length 99% of the emergency text"
+  },
+  {
+   "lang": "ko",
+   "template": "Severe Thunderstorm Warning",
+   "check": "fields",
+   "detail": "[SENDING AGENCY]: 0 vs 1 in English"
+  },
+  {
+   "lang": "ko",
+   "template": "Fire Warning",
+   "check": "fields",
+   "detail": "[SENDING AGENCY]: 0 vs 1 in English"
+  },
+  {
+   "lang": "ko",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Flash Flood Emergency 0.99 (English 0.95); length 98% of the emergency text"
+  },
+  {
+   "lang": "pt",
+   "template": "Avalanche Warning",
+   "check": "fields",
+   "detail": "[LOCATION]: 1 vs 2 in English"
+  },
+  {
+   "lang": "pt",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Flash Flood Emergency 0.98 (English 0.95); length 100% of the emergency text"
+  },
+  {
+   "lang": "ru",
+   "template": "Severe Thunderstorm Warning",
+   "check": "numbers",
+   "detail": "missing 80"
+  },
+  {
+   "lang": "ru",
+   "template": "Tsunami Warning",
+   "check": "fields",
+   "detail": "[TIME]: 2 vs 1 in English"
+  },
+  {
+   "lang": "ru",
+   "template": "Hazardous Materials Warning",
+   "check": "fields",
+   "detail": "[TIME]: 0 vs 1 in English"
+  },
+  {
+   "lang": "es",
+   "template": "Tornado Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Tornado Emergency 0.89 (English 0.89); length 96% of the emergency text"
+  },
+  {
+   "lang": "es",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Flash Flood Emergency 0.89 (English 0.95); length 98% of the emergency text"
+  },
+  {
+   "lang": "tl",
+   "template": "911 Outage Alert",
+   "check": "fields",
+   "detail": "[TIME]: 1 vs 0 in English"
+  },
+  {
+   "lang": "tl",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "detail": "similarity to Flash Flood Emergency 0.95 (English 0.95); length 96% of the emergency text"
+  }
+ ]
+}

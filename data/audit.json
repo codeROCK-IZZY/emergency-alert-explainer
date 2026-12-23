@@ -1,0 +1,262 @@
+{
+ "source": "eval/audit.md: each flag from eval/audit.js read by hand against the English template, plus issues found by reading the 11 templates NWS alerts use in every language.",
+ "verdicts": {
+  "error": "The official text says something different from the English template that a reader could act on. Heedline shows the note beside the text.",
+  "minor": "A wording or field difference that does not change what to do. Listed in eval/audit.md, not shown to readers.",
+  "ok": "The automated check flagged it, but the text is right (for example, 80 mph written as 130 km/h)."
+ },
+ "findings": [
+  {
+   "lang": "es",
+   "template": "Tornado Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "error",
+   "note": "The official Spanish text calls this a tornado EMERGENCY and says a tornado has been detected here. The English alert is a tornado WARNING: a tornado is happening or about to, but it may only have been seen on radar. Take shelter now either way."
+  },
+  {
+   "lang": "ru",
+   "template": "Tornado Warning",
+   "check": "reading",
+   "verdict": "error",
+   "note": "The official Russian text says a tornado has been detected where you are. The English warning does not say that: it may only have been seen on radar. Take shelter now either way."
+  },
+  {
+   "lang": "es",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "error",
+   "note": "The official Spanish text calls this a flash flood EMERGENCY and says it is extremely dangerous. The English alert is a flash flood WARNING, one level below an emergency. It is still life-threatening: do not travel unless you are leaving a flood area."
+  },
+  {
+   "lang": "pt",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "error",
+   "note": "The official Portuguese text says \"emergency\" (ALERTA DE EMERGÊNCIA) and \"extremely dangerous\". The English alert is a flash flood WARNING, one level below an emergency. It is still life-threatening: do not travel unless you are leaving a flood area."
+  },
+  {
+   "lang": "ko",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "error",
+   "note": "The official Korean text for a flash flood warning uses the same name as the flash flood emergency (돌발 홍수 비상경보), so the two cannot be told apart. This is a WARNING, one level below an emergency. It is still life-threatening."
+  },
+  {
+   "lang": "de",
+   "template": "Hazardous Materials Warning",
+   "check": "fields",
+   "verdict": "error",
+   "note": "The official German text leaves out where and when the release happened (it says \"in your region\"). The place and time are shown above."
+  },
+  {
+   "lang": "ru",
+   "template": "Hazardous Materials Warning",
+   "check": "fields",
+   "verdict": "error",
+   "note": "The official Russian text leaves out when the release happened. The time is shown above."
+  },
+  {
+   "lang": "ko",
+   "template": "Snow Squall Warning",
+   "check": "reading",
+   "verdict": "error",
+   "note": "The official Korean text calls this a heavy snow 주의보, the word Korea's weather agency uses for an advisory, one level below a warning (경보). This is a snow squall WARNING: visibility can drop to near zero within minutes."
+  },
+  {
+   "lang": "it",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "minor",
+   "note": "Says \"estremamente pericolosa\" (extremely dangerous) where English says \"dangerous\"; the name (ALLERTA vs EMERGENZA) is distinct."
+  },
+  {
+   "lang": "de",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "minor",
+   "note": "Says \"äußerst gefährliche\" (extremely dangerous); the name (STURZFLUTWARNUNG vs STURZFLUTNOTSTAND) is distinct."
+  },
+  {
+   "lang": "fr",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "minor",
+   "note": "Says \"extrêmement dangereuse\"; the name (AVIS vs RISQUE) is distinct."
+  },
+  {
+   "lang": "hi",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "minor",
+   "note": "Says \"अत्यधिक खतरनाक\" (extremely dangerous); the name (चेतावनी vs आपात स्थिति) is distinct."
+  },
+  {
+   "lang": "ru",
+   "template": "Tsunami Warning",
+   "check": "fields",
+   "verdict": "minor",
+   "note": "[TIME] appears twice (\"до [TIME] ... до [TIME]\"), so the end time is repeated."
+  },
+  {
+   "lang": "ko",
+   "template": "Severe Thunderstorm Warning",
+   "check": "fields",
+   "verdict": "minor",
+   "note": "No [SENDING AGENCY]; the sender is not named."
+  },
+  {
+   "lang": "ko",
+   "template": "Fire Warning",
+   "check": "fields",
+   "verdict": "minor",
+   "note": "No [SENDING AGENCY]; the sender is not named."
+  },
+  {
+   "lang": "it",
+   "template": "Test Alert",
+   "check": "fields",
+   "verdict": "minor",
+   "note": "No [SENDING AGENCY]; says the test is run by the national system itself."
+  },
+  {
+   "lang": "de",
+   "template": "Severe Thunderstorm Warning",
+   "check": "reading",
+   "verdict": "minor",
+   "note": "Typo \"Ëine\" and no colon after [SENDING AGENCY]."
+  },
+  {
+   "lang": "ar",
+   "template": "911 Outage Alert",
+   "check": "fields",
+   "verdict": "minor",
+   "note": "Adds \"until [TIME]\", which the English template does not have."
+  },
+  {
+   "lang": "tl",
+   "template": "911 Outage Alert",
+   "check": "fields",
+   "verdict": "minor",
+   "note": "Adds \"until [TIME]\", which the English template does not have."
+  },
+  {
+   "lang": "it",
+   "template": "Avalanche Warning",
+   "check": "fields",
+   "verdict": "minor",
+   "note": "\"LEAVE areas near [LOCATION]\" becomes \"leave this area\"."
+  },
+  {
+   "lang": "it",
+   "template": "Fire Warning",
+   "check": "fields",
+   "verdict": "minor",
+   "note": "Drops \"LEAVE areas near [LOCATION]\"; the evacuation instruction earlier in the text remains."
+  },
+  {
+   "lang": "it",
+   "template": "Hazardous Materials Warning",
+   "check": "fields",
+   "verdict": "minor",
+   "note": "\"LEAVE areas near [LOCATION]\" becomes \"leave this area\"; the release time is written as \"until [TIME]\"."
+  },
+  {
+   "lang": "pt",
+   "template": "Avalanche Warning",
+   "check": "fields",
+   "verdict": "minor",
+   "note": "\"LEAVE areas near [LOCATION]\" becomes \"leave this area\"."
+  },
+  {
+   "lang": "ht",
+   "template": "Fire Warning",
+   "check": "fields",
+   "verdict": "minor",
+   "note": "Drops \"LEAVE areas near [LOCATION]\"; the evacuation instruction earlier in the text remains."
+  },
+  {
+   "lang": "hi",
+   "template": "Tornado Warning",
+   "check": "reading",
+   "verdict": "minor",
+   "note": "Uses तूफान (storm) rather than a word for tornado; the shelter instructions are the tornado ones."
+  },
+  {
+   "lang": "hi",
+   "template": "Tornado Emergency",
+   "check": "reading",
+   "verdict": "minor",
+   "note": "Uses तूफान (storm) rather than a word for tornado."
+  },
+  {
+   "lang": "hi",
+   "template": "Snow Squall Warning",
+   "check": "reading",
+   "verdict": "minor",
+   "note": "Names it a snowfall warning (बर्फबारी की चेतावनी); the instructions match."
+  },
+  {
+   "lang": "ar",
+   "template": "Flash Flood Warning",
+   "check": "reading",
+   "verdict": "minor",
+   "note": "Says خطير للغاية (extremely dangerous) where English says dangerous; the name differs from the emergency."
+  },
+  {
+   "lang": "ko",
+   "template": "Extreme Wind Warning",
+   "check": "reading",
+   "verdict": "minor",
+   "note": "Typo \"[LOCATION]에역에\", and it is named 강풍 경보, the ordinary strong-wind warning."
+  },
+  {
+   "lang": "fr",
+   "template": "Severe Thunderstorm Warning",
+   "check": "numbers",
+   "verdict": "ok",
+   "note": "80 mph written as 130 km/h."
+  },
+  {
+   "lang": "de",
+   "template": "Severe Thunderstorm Warning",
+   "check": "numbers",
+   "verdict": "ok",
+   "note": "80 mph written as 128 km/h."
+  },
+  {
+   "lang": "ru",
+   "template": "Severe Thunderstorm Warning",
+   "check": "numbers",
+   "verdict": "ok",
+   "note": "80 mph written as 129 km/h."
+  },
+  {
+   "lang": "zh-Hans",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "ok",
+   "note": "警报 (warning) vs 紧急状态 (emergency); 危险 vs 极其危险. Matches English."
+  },
+  {
+   "lang": "zh-Hant",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "ok",
+   "note": "預警 vs 緊急狀態; 危險 vs 極度危險. Matches English."
+  },
+  {
+   "lang": "ht",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "ok",
+   "note": "AVÈTISMAN vs IJANS; danjere vs trè danjere. Matches English."
+  },
+  {
+   "lang": "tl",
+   "template": "Flash Flood Warning",
+   "check": "warning-vs-emergency",
+   "verdict": "ok",
+   "note": "BABALA vs EMERGENCY; mapanganib vs lubhang mapanganib. Matches English."
+  }
+ ]
+}
