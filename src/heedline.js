@@ -103,17 +103,18 @@ const DETECTION = {
 const HAIL = [[4, "softball"], [2.75, "baseball"], [2.5, "tennis ball"], [1.75, "golf ball"], [1.5, "ping pong ball"], [1.25, "half dollar"], [1, "quarter"], [0.88, "nickel"], [0.75, "penny"]];
 
 /** Plain-English facts drawn from the alert's structured fields. */
-export function facts(p, timeZone) {
+export function facts(p, timeZone, now = Date.now()) {
   const out = [];
   const end = endTime(p);
   if (end) {
-    const mins = Math.round((Date.parse(end) - Date.now()) / 60000);
+    // now = null leaves out "N minutes from now" (used for past sample alerts).
+    const mins = now === null ? 0 : Math.round((Date.parse(end) - now) / 60000);
     out.push({ label: "Until", text: formatTime(end, "en", timeZone) + (mins > 0 && mins < 48 * 60 ? ` (${mins < 120 ? `${mins} minutes` : `about ${Math.round(mins / 60)} hours`} from now)` : "") });
   }
   const det = param(p, "tornadoDetection") || param(p, "snowSquallDetection") || param(p, "flashFloodDetection") || param(p, "waterspoutDetection");
   if (det) out.push({ label: "How it was detected", text: DETECTION[det.toUpperCase()] || det });
   const gust = param(p, "maxWindGust");
-  if (gust) out.push({ label: "Strongest wind gusts", text: gust.toLowerCase().replace("mph", "mph") });
+  if (gust) out.push({ label: "Strongest wind gusts", text: gust.toLowerCase() });
   const hail = parseFloat(String(param(p, "maxHailSize")).replace(/[^0-9.]/g, ""));
   if (hail > 0) { const h = HAIL.find(([s]) => hail >= s); out.push({ label: "Largest hail", text: `${hail} inch${hail === 1 ? "" : "es"}${h ? ` (${h[1]} size)` : ""}` }); }
   const lvl = { Extreme: "Extraordinary threat to life or property", Severe: "Significant threat to life or property", Moderate: "Possible threat to life or property", Minor: "Minimal threat" }[p.severity];

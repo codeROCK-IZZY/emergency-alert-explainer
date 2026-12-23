@@ -13,7 +13,8 @@
   "scripts": {
     "test": "node --test",
     "lint": "eslint .",
-    "serve": "node src/server.js"
+    "serve": "node src/server.js",
+    "cli": "node src/cli.js"
   },
   "license": "MIT",
   "devDependencies": {

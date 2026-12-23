@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heedline: weather alerts in the official words, in your language</title>
+<meta name="description" content="See the weather alerts where you are in the FCC's official translations, in 14 languages, with what to do in plain English. No machine translation.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/PublicSans-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#results">Skip to alerts</a>
+<header class="top">
+  <div class="wrap">
+    <p class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="8" y="4" fill="#FF0000"/><rect width="32" height="8" y="12" fill="#FFA500"/><rect width="32" height="8" y="20" fill="#C71585"/></svg>Heedline</p>
+    <h1>Weather alerts in the official words, in your language.</h1>
+    <p class="lede">The FCC has approved translations of 18 emergency alerts in 13 languages plus English. Heedline finds the alerts where you are and shows each one in those exact words. If an alert has no official translation, Heedline says so plainly instead of guessing.</p>
+
+    <form id="find" class="find" novalidate>
+      <label for="where">ZIP code or street address</label>
+      <div class="row">
+        <input id="where" name="where" autocomplete="postal-code" inputmode="text" placeholder="73301, or 100 Main St, Lubbock, TX" required>
+        <button type="submit">Show alerts</button>
+        <button type="button" id="locate" class="quiet">Use my location</button>
+      </div>
+      <p id="formmsg" class="formmsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</header>
+
+<nav class="langs" aria-label="Language">
+  <div class="wrap">
+    <p id="langlabel" class="langlabel">Show official text in</p>
+    <div id="langlist" class="langlist" role="radiogroup" aria-labelledby="langlabel"></div>
+  </div>
+</nav>
+
+<main id="results" class="wrap" tabindex="-1">
+  <div id="status" aria-live="polite"></div>
+  <div id="alerts"></div>
+  <section id="samples" class="samples" aria-labelledby="samples-h">
+    <h2 id="samples-h">Real alerts from December 2026</h2>
+    <p>Open one to see what Heedline does with it. These have ended. To see alerts in effect now, enter a place above.</p>
+    <div id="samplelist" class="samplelist"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap footcols">
+    <section>
+      <h2>Where the words come from</h2>
+      <p>Each translation is the FCC's own text, from <a href="https://docs.fcc.gov/public/attachments/DA-25-12A1.pdf">DA 25-12, Appendices C and D</a>. Phone carriers have until June 12, 2028 to be able to show these templates in a phone's language. Heedline fills in the place, the end time and the sender. It never machine-translates instructions, because a wrong word in a life-safety message can send people the wrong way.</p>
+    </section>
+    <section>
+      <h2>What we found in the official text</h2>
+      <p>Reading the templates turned up 8 places where the official translation says something the English doesn't. For example, the Spanish tornado <em>warning</em> calls itself an <em>emergency</em>. Heedline shows a note beside those texts. <a href="https://github.com/codeROCK-IZZY/emergency-alert-explainer/blob/main/eval/audit.md">Read the full audit</a>.</p>
+    </section>
+    <section>
+      <h2>This isn't an official alert service</h2>
+      <p>Alerts come live from the <a href="https://www.weather.gov/documentation/services-web-api">National Weather Service API</a>. Locations come from the Census Bureau. Nothing you enter is stored. In an emergency, follow local officials and <a href="https://www.weather.gov">weather.gov</a>. <a href="https://github.com/codeROCK-IZZY/emergency-alert-explainer">Source code</a></p>
+    </section>
+  </div>
+</footer>
+</body>
+</html>

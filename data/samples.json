@@ -1,0 +1,390 @@
+[
+ {
+  "timeZone": "America/Chicago",
+  "alert": {
+   "id": "urn:oid:2.49.0.1.840.0.b2b993b08a022131594da77edeaacbf433a0281d.001.1",
+   "areaDesc": "Caddo, OK; Grady, OK",
+   "sent": "2026-12-22T17:17:00-06:00",
+   "effective": "2026-12-22T17:17:00-06:00",
+   "onset": "2026-12-22T17:17:00-06:00",
+   "expires": "2026-12-22T17:45:00-06:00",
+   "ends": "2026-12-22T17:45:00-06:00",
+   "status": "Actual",
+   "messageType": "Alert",
+   "category": "Met",
+   "severity": "Extreme",
+   "certainty": "Observed",
+   "urgency": "Immediate",
+   "event": "Tornado Warning",
+   "senderName": "NWS Norman OK",
+   "headline": "Tornado Warning issued December 22 at 5:17PM CST until December 22 at 5:45PM CST by NWS Norman OK",
+   "description": "TOROUN\n\nThe National Weather Service in Norman has issued a\n\n* Tornado Warning for...\nWest Central Grady County in central Oklahoma...\nSoutheastern Caddo County in southwestern Oklahoma...\n\n* Until 545 PM CST.\n\n* At 517 PM CST, a severe thunderstorm capable of producing a tornado\nwas located over Boone, or 17 miles southwest of Anadarko, moving\nnortheast at 50 mph.\n\nHAZARD...Tornado and quarter size hail.\n\nSOURCE...Radar indicated rotation.\n\nIMPACT...Flying debris will be dangerous to those caught without\nshelter. Mobile homes will be damaged or destroyed. Damage\nto roofs, windows and vehicles will occur. Tree damage is\nlikely.\n\n* Locations impacted include...\nAnadarko, Apache, Verden, Cement, Boone, Stecker and Laverty.",
+   "instruction": "Move to an interior room on the lowest floor of a well-built building\naway from windows. If you are outdoors, in a mobile home, or in a\nvehicle, move to the closest substantial shelter and protect yourself\nfrom flying debris.",
+   "response": "Shelter",
+   "parameters": {
+    "AWIPSidentifier": [
+     "TOROUN"
+    ],
+    "WMOidentifier": [
+     "WFUS54 KOUN 222317"
+    ],
+    "eventMotionDescription": [
+     "2026-12-22T23:17:00-00:00...storm...243DEG...42KT...34.88,-98.46"
+    ],
+    "maxHailSize": [
+     "1.00"
+    ],
+    "tornadoDetection": [
+     "RADAR INDICATED"
+    ],
+    "BLOCKCHANNEL": [
+     "EAS",
+     "NWEM"
+    ],
+    "EAS-ORG": [
+     "WXR"
+    ],
+    "VTEC": [
+     "/O.NEW.KOUN.TO.W.0114.261222T2317Z-261222T2345Z/"
+    ],
+    "eventEndingTime": [
+     "2026-12-22T17:45:00-06:00"
+    ],
+    "WEAHandling": [
+     "Imminent Threat"
+    ],
+    "CMAMtext": [
+     "NWS: TORNADO WARNING in this area til 5:45 PM CST. Take shelter now. Check media."
+    ],
+    "CMAMlongtext": [
+     "National Weather Service: TORNADO WARNING in this area until 5:45 PM CST. Take shelter now in a basement or an interior room on the lowest floor of a sturdy building. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris. Check media."
+    ]
+   }
+  }
+ },
+ {
+  "timeZone": "America/Chicago",
+  "alert": {
+   "id": "urn:oid:2.49.0.1.840.0.bc26886d9baeb23f558045d6db1f31b06d43f649.001.1",
+   "areaDesc": "Childress, TX; Hall, TX",
+   "sent": "2026-12-22T14:38:00-06:00",
+   "effective": "2026-12-22T14:38:00-06:00",
+   "onset": "2026-12-22T14:38:00-06:00",
+   "expires": "2026-12-22T15:30:00-06:00",
+   "ends": "2026-12-22T15:30:00-06:00",
+   "status": "Actual",
+   "messageType": "Alert",
+   "category": "Met",
+   "severity": "Severe",
+   "certainty": "Observed",
+   "urgency": "Immediate",
+   "event": "Severe Thunderstorm Warning",
+   "senderName": "NWS Lubbock TX",
+   "headline": "Severe Thunderstorm Warning issued December 22 at 2:38PM CST until December 22 at 3:30PM CST by NWS Lubbock TX",
+   "description": "SVRLUB\n\nThe National Weather Service in Lubbock has issued a\n\n* Severe Thunderstorm Warning for...\nWestern Childress County in the panhandle of Texas...\nHall County in the panhandle of Texas...\n\n* Until 330 PM CST.\n\n* At 238 PM CST, a severe thunderstorm was located near Turkey,\nmoving northeast at 50 mph.\n\nTHIS IS A DESTRUCTIVE STORM FOR TURKEY AND CENTRAL HALL COUNTY.\n\nHAZARD...90 mph wind gusts.\n\nSOURCE...Radar indicated.\n\nIMPACT...You are in a life-threatening situation. Flying debris may\nbe deadly to those caught without shelter. Mobile homes\nwill be heavily damaged or destroyed. Homes and businesses\nwill have substantial roof and window damage. Expect\nextensive tree damage and power outages.\n\n* Locations impacted include...\nMemphis, Turkey, Tell, Brice, Estelline, Lakeview and Plaska\nCommunity.",
+   "instruction": "Seek shelter now inside an interior room on the lowest floor of a\nwell-built structure. This storm is capable of producing widespread\ndestructive winds.",
+   "response": "Shelter",
+   "parameters": {
+    "AWIPSidentifier": [
+     "SVRLUB"
+    ],
+    "WMOidentifier": [
+     "WUUS54 KLUB 222038"
+    ],
+    "eventMotionDescription": [
+     "2026-12-22T20:38:00-00:00...storm...229DEG...43KT...34.4,-100.83"
+    ],
+    "windThreat": [
+     "RADAR INDICATED"
+    ],
+    "maxWindGust": [
+     "90 MPH"
+    ],
+    "hailThreat": [
+     "RADAR INDICATED"
+    ],
+    "maxHailSize": [
+     "0.00"
+    ],
+    "thunderstormDamageThreat": [
+     "DESTRUCTIVE"
+    ],
+    "BLOCKCHANNEL": [
+     "EAS",
+     "NWEM"
+    ],
+    "EAS-ORG": [
+     "WXR"
+    ],
+    "VTEC": [
+     "/O.NEW.KLUB.SV.W.0306.261222T2038Z-261222T2130Z/"
+    ],
+    "eventEndingTime": [
+     "2026-12-22T15:30:00-06:00"
+    ],
+    "WEAHandling": [
+     "Imminent Threat"
+    ],
+    "CMAMtext": [
+     "NWS:DESTRUCTIVE WIND STORM in this area til 330 PM CST. Take shelter now. Check media."
+    ],
+    "CMAMlongtext": [
+     "National Weather Service: SEVERE THUNDERSTORM WARNING in effect for this area until 3:30 PM CST for DESTRUCTIVE 90 mph winds. Take shelter in a sturdy building, away from windows. Flying debris may be deadly to those caught without shelter."
+    ]
+   }
+  }
+ },
+ {
+  "timeZone": "America/New_York",
+  "alert": {
+   "id": "urn:oid:2.49.0.1.840.0.0212194894f48c1bbf28e23ab4d4af7cf2cb9aa4.001.1",
+   "areaDesc": "Broward, FL",
+   "sent": "2026-12-17T11:52:00-05:00",
+   "effective": "2026-12-17T11:52:00-05:00",
+   "onset": "2026-12-17T11:52:00-05:00",
+   "expires": "2026-12-17T13:15:00-05:00",
+   "ends": "2026-12-17T13:15:00-05:00",
+   "status": "Actual",
+   "messageType": "Alert",
+   "category": "Met",
+   "severity": "Severe",
+   "certainty": "Likely",
+   "urgency": "Immediate",
+   "event": "Flash Flood Warning",
+   "senderName": "NWS Miami FL",
+   "headline": "Flash Flood Warning issued December 17 at 11:52AM EST until December 17 at 1:15PM EST by NWS Miami FL",
+   "description": "FFWMFL\n\nThe National Weather Service in Miami has issued a\n\n* Flash Flood Warning for...\nCentral Broward County in southeastern Florida...\n\n* Until 115 PM EST.\n\n* At 1152 AM EST, Doppler radar and automated rain gauges indicated\nthunderstorms producing heavy rain over Fort Lauderdale - Hollywood\nInternational Airport, or near Hollywood, moving northeast at 5\nmph. Between 3 and 4 inches of rain have fallen. Additional\nrainfall amounts of 1 to 3 inches are possible in the warned area.\nFlash flooding is ongoing or expected to begin shortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar and automated gauges.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nFort Lauderdale, Hollywood, Dania Beach, Fort Lauderdale -\nHollywood International Airport and Port Everglades.",
+   "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+   "response": "Avoid",
+   "parameters": {
+    "AWIPSidentifier": [
+     "FFWMFL"
+    ],
+    "WMOidentifier": [
+     "WGUS52 KMFL 171652"
+    ],
+    "flashFloodDetection": [
+     "RADAR AND GAUGE INDICATED"
+    ],
+    "BLOCKCHANNEL": [
+     "EAS",
+     "NWEM",
+     "CMAS"
+    ],
+    "EAS-ORG": [
+     "WXR"
+    ],
+    "VTEC": [
+     "/O.NEW.KMFL.FF.W.0025.261217T1652Z-261217T1815Z/"
+    ],
+    "eventEndingTime": [
+     "2026-12-17T13:15:00-05:00"
+    ]
+   }
+  }
+ },
+ {
+  "timeZone": "America/Denver",
+  "alert": {
+   "id": "urn:oid:2.49.0.1.840.0.ac383dd23e008fc6c9cf4a34c54d24f1d64b997e.001.1",
+   "areaDesc": "Moffat, CO; Rio Blanco, CO; Routt, CO",
+   "sent": "2026-12-15T18:59:00-07:00",
+   "effective": "2026-12-15T18:59:00-07:00",
+   "onset": "2026-12-15T18:59:00-07:00",
+   "expires": "2026-12-15T19:30:00-07:00",
+   "ends": "2026-12-15T19:30:00-07:00",
+   "status": "Actual",
+   "messageType": "Alert",
+   "category": "Met",
+   "severity": "Severe",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Snow Squall Warning",
+   "senderName": "NWS Grand Junction CO",
+   "headline": "Snow Squall Warning issued December 15 at 6:59PM MST until December 15 at 7:30PM MST by NWS Grand Junction CO",
+   "description": "The National Weather Service in Grand Junction has issued a\n\n* Snow Squall Warning for...\nSoutheastern Moffat County in northwestern Colorado...\nNorth Central Rio Blanco County in northwestern Colorado...\nWest Central Routt County in northwestern Colorado...\n\n* Until 730 PM MST.\n\n* At 659 PM MST, a dangerous snow squall was located along a line\nfrom 15 miles northwest of Craig to 21 miles northeast of Rangely,\nor along a line from 15 miles northwest of Craig to 53 miles west\nof Craig, moving east at 40 mph.\n\nHAZARD...Intense bursts of heavy snow and gusty winds leading to\nblowing snow and rapidly falling visibility to less than\none-quarter mile. Wind gusts greater than 35 mph.\n\nSOURCE...Radar indicated.\n\nIMPACT...Travel will become difficult and potentially dangerous\nwithin minutes.\n\n* Locations impacted include...\nCraig, Juniper Springs, Lay, Maybell, Axial, Loyd, Sunbeam,\nHamilton and Elk Springs.",
+   "instruction": "Slow Down! Rapid changes in visibility and road conditions are\nexpected with this dangerous snow squall. Be alert for sudden\nwhiteout conditions.\n\nReduce your speed and turn on headlights! During snow squalls, the\nvisibility may suddenly drop to near zero in whiteout conditions.",
+   "response": "Avoid",
+   "parameters": {
+    "AWIPSidentifier": [
+     "SQWGJT"
+    ],
+    "WMOidentifier": [
+     "WWUS55 KGJT 160159"
+    ],
+    "eventMotionDescription": [
+     "2026-12-16T01:59:00-00:00...storm...285DEG...34KT...40.71,-107.71 40.41,-108.01 40.33,-108.54"
+    ],
+    "snowSquallDetection": [
+     "RADAR INDICATED"
+    ],
+    "BLOCKCHANNEL": [
+     "EAS",
+     "NWEM",
+     "CMAS"
+    ],
+    "EAS-ORG": [
+     "WXR"
+    ],
+    "VTEC": [
+     "/O.NEW.KGJT.SQ.W.0009.261216T0159Z-261216T0230Z/"
+    ],
+    "eventEndingTime": [
+     "2026-12-15T19:30:00-07:00"
+    ]
+   }
+  }
+ },
+ {
+  "timeZone": "America/Chicago",
+  "alert": {
+   "id": "urn:oid:2.49.0.1.840.0.9fc9e8fb411e5ec8f9f6f8b1f41a1b919583d348.001.1",
+   "areaDesc": "Hockley, TX; Lubbock, TX; Lynn, TX; Terry, TX",
+   "sent": "2026-12-22T13:29:00-06:00",
+   "effective": "2026-12-22T13:29:00-06:00",
+   "onset": "2026-12-22T13:29:00-06:00",
+   "expires": "2026-12-22T14:00:00-06:00",
+   "ends": "2026-12-22T14:00:00-06:00",
+   "status": "Actual",
+   "messageType": "Alert",
+   "category": "Met",
+   "severity": "Severe",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Dust Storm Warning",
+   "senderName": "NWS Lubbock TX",
+   "headline": "Dust Storm Warning issued December 22 at 1:29PM CST until December 22 at 2:00PM CST by NWS Lubbock TX",
+   "description": "The National Weather Service in Lubbock has issued a\n\n* Dust Storm Warning for...\nSoutheastern Hockley County in northwestern Texas...\nLubbock County in northwestern Texas...\nNorthern Lynn County in northwestern Texas...\nNortheastern Terry County in northwestern Texas...\n\n* Until 200 PM CST.\n\n* At 129 PM CST, an area of blowing dust was located near Wolfforth,\nor 11 miles west of Lubbock, moving northeast at 30 mph.\n\nHAZARD...Less than a quarter mile visibility.\n\nSOURCE...Radar indicated.\n\nIMPACT...Dangerous life-threatening travel.\n\n* Locations impacted include...\nLubbock, Slaton, Wolfforth, Shallowater, Idalou, Ransom Canyon,\nWoodrow, Lubbock South Plains Mall, Texas Tech University, Downtown\nLubbock, Slide, Lubbock International Airport, Reese Center, New\nDeal, Meadow, Wilson, Smyer, Buffalo Springs and Ropesville.",
+   "instruction": "Motorists should not drive into a dust storm. PULL ASIDE STAY ALIVE!\n\nDust storms lead to dangerous driving conditions with visibility\nreduced to near zero. If driving, avoid dust storms if possible. If\ncaught in one, pull off the road, turn off your lights and keep your\nfoot off the brake.",
+   "response": "Avoid",
+   "parameters": {
+    "AWIPSidentifier": [
+     "DSWLUB"
+    ],
+    "WMOidentifier": [
+     "WWUS54 KLUB 221929"
+    ],
+    "eventMotionDescription": [
+     "2026-12-22T19:29:00-00:00...storm...242DEG...24KT...33.51,-102.07"
+    ],
+    "BLOCKCHANNEL": [
+     "EAS",
+     "NWEM"
+    ],
+    "EAS-ORG": [
+     "WXR"
+    ],
+    "VTEC": [
+     "/O.NEW.KLUB.DS.W.0005.261222T1929Z-261222T2000Z/"
+    ],
+    "eventEndingTime": [
+     "2026-12-22T14:00:00-06:00"
+    ],
+    "WEAHandling": [
+     "Imminent Threat"
+    ],
+    "CMAMtext": [
+     "NWS: DUST STORM WARNING til 2:00 PM CST. Be ready for a sudden drop to zero visibility."
+    ],
+    "CMAMlongtext": [
+     "National Weather Service: DUST STORM WARNING for this area until 2:00 PM CST. Be ready for sudden drop to zero visibility. Pull Aside, Stay Alive! When visibility drops, pull far off the road and put your vehicle in park. Turn the lights off and keep your foot off the brake. Infants, the elderly and those with respiratory issues urged to take precautions."
+    ]
+   }
+  }
+ },
+ {
+  "timeZone": "America/New_York",
+  "alert": {
+   "id": "urn:oid:2.49.0.1.840.0.0b470c38181d7de8b17ca23aac3735487a5e8c47.001.2",
+   "areaDesc": "Orleans; Essex; Caledonia",
+   "sent": "2026-12-16T01:21:00-05:00",
+   "effective": "2026-12-16T01:21:00-05:00",
+   "onset": "2026-12-16T10:00:00-05:00",
+   "expires": "2026-12-16T15:30:00-05:00",
+   "ends": "2026-12-16T23:00:00-05:00",
+   "status": "Actual",
+   "messageType": "Alert",
+   "category": "Met",
+   "severity": "Severe",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Winter Storm Warning",
+   "senderName": "NWS Burlington VT",
+   "headline": "Winter Storm Warning issued December 16 at 1:21AM EST until December 16 at 11:00PM EST by NWS Burlington VT",
+   "description": "* WHAT...Heavy snow expected. Total snow accumulations between 4 and\n8 inches. Winds gusting as high as 40 mph.\n\n* WHERE...Caledonia, Essex, and Orleans Counties.\n\n* WHEN...From 10 AM this morning to 11 PM EST this evening.\n\n* IMPACTS...Plan on slippery and hazardous travel conditions,\nespecially during the Wednesday evening commute. Isolated power\noutages are possible.\n\n* ADDITIONAL DETAILS...Snowfall rates of 1 to 2 inches per hour are\npossible at times between 2 PM and 9 PM today, and rates of up to 3\ninches per hour are possible late this evening. Visibilities will\nbe reduced to below 1 mile at times.",
+   "instruction": "If you must travel, keep an extra flashlight, food, and water in your\nvehicle in case of an emergency. For the latest on road conditions in\nVermont, visit https://newengland511.org.",
+   "response": "Prepare",
+   "parameters": {
+    "AWIPSidentifier": [
+     "WSWBTV"
+    ],
+    "WMOidentifier": [
+     "WWUS41 KBTV 160621"
+    ],
+    "NWSheadline": [
+     "WINTER STORM WARNING IN EFFECT FROM 10 AM THIS MORNING TO 11 PM EST THIS EVENING"
+    ],
+    "BLOCKCHANNEL": [
+     "EAS",
+     "NWEM",
+     "CMAS"
+    ],
+    "EAS-ORG": [
+     "WXR"
+    ],
+    "VTEC": [
+     "/O.NEW.KBTV.WS.W.0004.261216T1500Z-261217T0400Z/"
+    ],
+    "eventEndingTime": [
+     "2026-12-16T23:00:00-05:00"
+    ]
+   }
+  }
+ },
+ {
+  "timeZone": "America/Denver",
+  "alert": {
+   "id": "urn:oid:2.49.0.1.840.0.7821053cf769131def5f1c988df445ec46f084f3.001.1",
+   "areaDesc": "Southwest Mountains",
+   "sent": "2026-12-21T11:28:00-07:00",
+   "effective": "2026-12-21T11:28:00-07:00",
+   "onset": "2026-12-22T17:00:00-07:00",
+   "expires": "2026-12-21T19:30:00-07:00",
+   "ends": "2026-12-24T08:00:00-07:00",
+   "status": "Actual",
+   "messageType": "Alert",
+   "category": "Met",
+   "severity": "Severe",
+   "certainty": "Likely",
+   "urgency": "Expected",
+   "event": "Extreme Cold Warning",
+   "senderName": "NWS Albuquerque NM",
+   "headline": "Extreme Cold Warning issued December 21 at 11:28AM MST until December 24 at 8:00AM MST by NWS Albuquerque NM",
+   "description": "* WHAT...Dangerously cold wind chills as low as 11 below expected.\n\n* WHERE...Southwest Mountains.\n\n* WHEN...From 5 PM Tuesday to 8 AM MST Thursday.\n\n* IMPACTS...The cold wind chills as low as 10 below zero could result\nin hypothermia if precautions are not taken.",
+   "instruction": "Dress in layers including a hat, face mask, and gloves if you must go\noutside.\n\nTo prevent water pipes from freezing, wrap, drain or allow them to\ndrip slowly.\n\nKeep pets indoors as much as possible.\n\nMake frequent checks on older family, friends, and neighbors. Ensure\nportable heaters are used correctly. Do not use generators or grills\ninside.",
+   "response": "Prepare",
+   "parameters": {
+    "AWIPSidentifier": [
+     "NPWABQ"
+    ],
+    "WMOidentifier": [
+     "WWUS75 KABQ 211828"
+    ],
+    "NWSheadline": [
+     "EXTREME COLD WARNING IN EFFECT FROM 5 PM TUESDAY TO 8 AM MST THURSDAY"
+    ],
+    "BLOCKCHANNEL": [
+     "EAS",
+     "NWEM",
+     "CMAS"
+    ],
+    "VTEC": [
+     "/O.NEW.KABQ.EC.W.0003.261223T0000Z-261224T1500Z/"
+    ],
+    "eventEndingTime": [
+     "2026-12-24T08:00:00-07:00"
+    ]
+   }
+  }
+ }
+]

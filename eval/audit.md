@@ -17,6 +17,12 @@ Each issue gets one of three verdicts:
 
 These verdicts rest on the specific words quoted below, checked against dictionaries and against the paired emergency text in the same language. No native speaker has reviewed them. **A native speaker should confirm every verdict before anyone relies on this audit beyond this demo.**
 
+The protocol (`eval/README.md`) keeps a "needs a native speaker" verdict for flags that can't be judged confidently. No error landed there, because each one rests on one of two kinds of evidence:
+- a mechanical fact: an identical headline, or a missing or repeated field;
+- a single word quoted below with its dictionary meaning (EMERGENCIA, EMERGÊNCIA, обнаружен, 주의보).
+
+None of them depends on a judgement of tone or fluency.
+
 ## Errors (shown to readers)
 
 ### Spanish — Tornado Warning reads as a Tornado Emergency
