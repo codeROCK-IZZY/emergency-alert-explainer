@@ -40,8 +40,8 @@ author can't judge confidently are marked "needs a native speaker" rather than c
 
 ### B. How many alerts have an official translation (2025)
 
-Unique 2025 VTEC events from the IEM archive (one per office, phenomenon, significance and event number, at
-issuance), mapped to templates by this frozen rule:
+Unique 2025 VTEC events from the IEM archive (one per office, phenomenon, significance and event number; an
+event counts as an emergency or destructive if any of its rows is tagged so), mapped to templates by this frozen rule:
 
 | NWS alert | Template |
 |---|---|

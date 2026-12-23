@@ -17,10 +17,13 @@ for await (const line of rl) {
   const c = line.split(",");
   if (!head) { head = c; continue; }
   const r = Object.fromEntries(head.map((h, i) => [h, c[i]]));
-  if (r.status !== "NEW") continue;
+  // One record per event, whatever its final status (IEM's status column holds each segment's last state,
+  // mostly CAN or EXP). An event counts as an emergency or destructive if any of its rows is tagged so.
   const k = `${r.wfo}.${r.phenomena}.${r.significance}.${r.eventid}.${r.vtec_year}`;
   const prev = events.get(k);
-  if (!prev || r.gtype === "P") events.set(k, r); // the polygon row carries the storm-based tags
+  if (!prev) { events.set(k, { ...r }); continue; }
+  if (r.is_emergency === "True") prev.is_emergency = "True";
+  if (r.damagetag === "DESTRUCTIVE") prev.damagetag = "DESTRUCTIVE";
 }
 const out = { events: events.size, by_significance: {}, by_template: {}, warnings: { total: 0, with_template: 0 }, all: { total: 0, with_template: 0 }, top_without: {} };
 const NAMES = { W: "warning", A: "watch", Y: "advisory", S: "statement" };
