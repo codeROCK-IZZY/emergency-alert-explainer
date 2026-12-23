@@ -1,0 +1,492 @@
+{
+ "split": "test",
+ "alerts": 8441,
+ "time": {
+  "with_truth": 6042,
+  "heedline": 4693,
+  "expires_baseline": 1241,
+  "misses": [
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0ba20fc54168563d779a03665ff4ff6f463e02f1.002.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 6 AM PST SUNDAY... ...GALE WARNING IN EFFECT FROM 6 AM TO 11 PM PST SUNDAY",
+    "truth": "2026-12-21T07:00:00.000Z",
+    "heedline": "2026-12-20T06:00:00-08:00",
+    "ends": "2026-12-20T06:00:00-08:00",
+    "expires": "2026-12-19T00:30:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0ba20fc54168563d779a03665ff4ff6f463e02f1.001.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 6 AM PST SUNDAY... ...GALE WARNING IN EFFECT FROM 6 AM TO 11 PM PST SUNDAY",
+    "truth": "2026-12-21T07:00:00.000Z",
+    "heedline": "2026-12-20T06:00:00-08:00",
+    "ends": "2026-12-20T06:00:00-08:00",
+    "expires": "2026-12-19T00:30:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0ba20fc54168563d779a03665ff4ff6f463e02f1.003.1",
+    "event": "Hazardous Seas Warning",
+    "text": "HAZARDOUS SEAS WARNING REMAINS IN EFFECT UNTIL 10 AM PST SATURDAY... ...STORM WARNING IN EFFECT FROM 1 AM TO 5 PM PST SUNDAY",
+    "truth": "2026-12-21T01:00:00.000Z",
+    "heedline": "2026-12-19T10:00:00-08:00",
+    "ends": "2026-12-19T10:00:00-08:00",
+    "expires": "2026-12-19T00:30:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0ba20fc54168563d779a03665ff4ff6f463e02f1.004.1",
+    "event": "Hazardous Seas Warning",
+    "text": "HAZARDOUS SEAS WARNING REMAINS IN EFFECT UNTIL 10 AM PST SATURDAY... ...STORM WARNING IN EFFECT FROM 1 AM TO 5 PM PST SUNDAY",
+    "truth": "2026-12-21T01:00:00.000Z",
+    "heedline": "2026-12-19T10:00:00-08:00",
+    "ends": "2026-12-19T10:00:00-08:00",
+    "expires": "2026-12-19T00:30:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.80bf9b4b85771611c69d19f41ee029d0305091ab.002.1",
+    "event": "Cold Weather Advisory",
+    "text": "COLD WEATHER ADVISORY REMAINS IN EFFECT FROM 11 PM THIS EVENING TO 9 AM PST SATURDAY... ...WIND ADVISORY REMAINS IN EFFECT FROM 1 PM TO 10 PM PST SUNDAY",
+    "truth": "2026-12-21T06:00:00.000Z",
+    "heedline": "2026-12-19T09:00:00-08:00",
+    "ends": "2026-12-19T09:00:00-08:00",
+    "expires": "2026-12-19T07:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0c73f7eb17f92921f382759a71b8511ffc33113a.002.3",
+    "event": "Beach Hazards Statement",
+    "text": "BEACH HAZARDS STATEMENT REMAINS IN EFFECT THROUGH SUNDAY MORNING... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 4 AM MONDAY TO 4 AM PST TUESDAY... ...COAST",
+    "truth": "2026-12-22T12:00:00.000Z",
+    "heedline": "2026-12-20T09:00:00-08:00",
+    "ends": "2026-12-20T09:00:00-08:00",
+    "expires": "2026-12-19T06:15:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0c73f7eb17f92921f382759a71b8511ffc33113a.002.2",
+    "event": "Coastal Flood Watch",
+    "text": "BEACH HAZARDS STATEMENT REMAINS IN EFFECT THROUGH SUNDAY MORNING... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 4 AM MONDAY TO 4 AM PST TUESDAY... ...COAST",
+    "truth": "2026-12-22T12:00:00.000Z",
+    "heedline": "2026-12-24T15:00:00-08:00",
+    "ends": "2026-12-24T15:00:00-08:00",
+    "expires": "2026-12-19T06:15:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0c73f7eb17f92921f382759a71b8511ffc33113a.001.3",
+    "event": "Coastal Flood Watch",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 9 AM PST SUNDAY... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 4 AM SATURDAY TO 4 AM PST TUESDAY... ...COASTAL F",
+    "truth": "2026-12-22T12:00:00.000Z",
+    "heedline": "2026-12-24T15:00:00-08:00",
+    "ends": "2026-12-24T15:00:00-08:00",
+    "expires": "2026-12-19T06:15:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0c73f7eb17f92921f382759a71b8511ffc33113a.001.1",
+    "event": "High Surf Advisory",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 9 AM PST SUNDAY... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 4 AM SATURDAY TO 4 AM PST TUESDAY... ...COASTAL F",
+    "truth": "2026-12-22T12:00:00.000Z",
+    "heedline": "2026-12-20T09:00:00-08:00",
+    "ends": "2026-12-20T09:00:00-08:00",
+    "expires": "2026-12-19T06:15:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.5edca5961107e92b5d33fd5f190e0134870776e5.002.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL MIDNIGHT PST SUNDAY NIGHT... ...GALE WATCH REMAINS IN EFFECT FROM LATE SUNDAY NIGHT THROUGH TUESDAY EVENING",
+    "truth": "2026-12-20T08:00:00.000Z",
+    "heedline": "2026-12-21T00:00:00-08:00",
+    "ends": "2026-12-21T00:00:00-08:00",
+    "expires": "2026-12-19T04:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.5edca5961107e92b5d33fd5f190e0134870776e5.003.2",
+    "event": "Gale Watch",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 6 PM PST SUNDAY... ...GALE WATCH REMAINS IN EFFECT FROM SUNDAY EVENING THROUGH TUESDAY AFTERNOON",
+    "truth": "2026-12-21T02:00:00.000Z",
+    "heedline": "2026-12-22T18:00:00-08:00",
+    "ends": "2026-12-22T18:00:00-08:00",
+    "expires": "2026-12-19T04:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.5edca5961107e92b5d33fd5f190e0134870776e5.001.2",
+    "event": "Gale Watch",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 6 PM PST SUNDAY... ...GALE WATCH REMAINS IN EFFECT FROM SUNDAY EVENING THROUGH TUESDAY AFTERNOON",
+    "truth": "2026-12-21T02:00:00.000Z",
+    "heedline": "2026-12-22T18:00:00-08:00",
+    "ends": "2026-12-22T18:00:00-08:00",
+    "expires": "2026-12-19T04:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.5edca5961107e92b5d33fd5f190e0134870776e5.002.2",
+    "event": "Gale Watch",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL MIDNIGHT PST SUNDAY NIGHT... ...GALE WATCH REMAINS IN EFFECT FROM LATE SUNDAY NIGHT THROUGH TUESDAY EVENING",
+    "truth": "2026-12-20T08:00:00.000Z",
+    "heedline": "2026-12-23T00:00:00-08:00",
+    "ends": "2026-12-23T00:00:00-08:00",
+    "expires": "2026-12-19T04:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.9dbdf6253872b91c94187d19efc2eda28e85d753.002.1",
+    "event": "High Surf Advisory",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 6 PM PST SUNDAY... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 4 AM TO 9 AM PST MONDAY",
+    "truth": "2026-12-21T17:00:00.000Z",
+    "heedline": "2026-12-20T18:00:00-08:00",
+    "ends": "2026-12-20T18:00:00-08:00",
+    "expires": "2026-12-19T10:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.9dbdf6253872b91c94187d19efc2eda28e85d753.001.2",
+    "event": "High Surf Advisory",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 1 AM PST SATURDAY... ...HIGH SURF WARNING REMAINS IN EFFECT FROM 1 AM TO 9 PM PST SATURDAY... ...COASTAL FLOOD ADVISO",
+    "truth": "2026-12-19T17:00:00.000Z",
+    "heedline": "2026-12-19T01:00:00-08:00",
+    "ends": "2026-12-19T01:00:00-08:00",
+    "expires": "2026-12-19T10:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.9dbdf6253872b91c94187d19efc2eda28e85d753.001.1",
+    "event": "High Surf Warning",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 1 AM PST SATURDAY... ...HIGH SURF WARNING REMAINS IN EFFECT FROM 1 AM TO 9 PM PST SATURDAY... ...COASTAL FLOOD ADVISO",
+    "truth": "2026-12-19T17:00:00.000Z",
+    "heedline": "2026-12-19T21:00:00-08:00",
+    "ends": "2026-12-19T21:00:00-08:00",
+    "expires": "2026-12-19T10:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.9dbdf6253872b91c94187d19efc2eda28e85d753.003.2",
+    "event": "Beach Hazards Statement",
+    "text": "BEACH HAZARDS STATEMENT REMAINS IN EFFECT THROUGH SUNDAY MORNING... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 4 AM TO 9 AM PST MONDAY",
+    "truth": "2026-12-21T17:00:00.000Z",
+    "heedline": "2026-12-20T09:00:00-08:00",
+    "ends": "2026-12-20T09:00:00-08:00",
+    "expires": "2026-12-19T10:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.493a5c678b11771e18bd7005bfc44a91d1256683.003.2",
+    "event": "Beach Hazards Statement",
+    "text": "BEACH HAZARDS STATEMENT REMAINS IN EFFECT THROUGH SUNDAY MORNING... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 4 AM TO 9 AM PST MONDAY",
+    "truth": "2026-12-21T17:00:00.000Z",
+    "heedline": "2026-12-20T09:00:00-08:00",
+    "ends": "2026-12-20T09:00:00-08:00",
+    "expires": "2026-12-19T15:15:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.493a5c678b11771e18bd7005bfc44a91d1256683.001.2",
+    "event": "High Surf Warning",
+    "text": "HIGH SURF WARNING NOW IN EFFECT UNTIL 9 PM PST SATURDAY... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 1 AM TO 9 AM PST SATURDAY",
+    "truth": "2026-12-19T17:00:00.000Z",
+    "heedline": "2026-12-19T21:00:00-08:00",
+    "ends": "2026-12-19T21:00:00-08:00",
+    "expires": "2026-12-19T15:15:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.493a5c678b11771e18bd7005bfc44a91d1256683.002.1",
+    "event": "High Surf Advisory",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 6 PM PST SUNDAY... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 4 AM TO 9 AM PST MONDAY",
+    "truth": "2026-12-21T17:00:00.000Z",
+    "heedline": "2026-12-20T18:00:00-08:00",
+    "ends": "2026-12-20T18:00:00-08:00",
+    "expires": "2026-12-19T15:15:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0d46716e0a762e08ab22619d81e17c3b6181fb4f.001.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 9 AM PST SUNDAY... ...GALE WARNING REMAINS IN EFFECT FROM 9 AM TO 9 PM PST SUNDAY",
+    "truth": "2026-12-21T05:00:00.000Z",
+    "heedline": "2026-12-20T09:00:00-08:00",
+    "ends": "2026-12-20T09:00:00-08:00",
+    "expires": "2026-12-19T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0d46716e0a762e08ab22619d81e17c3b6181fb4f.002.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 3 AM PST SUNDAY... ...GALE WARNING REMAINS IN EFFECT FROM 9 AM TO 9 PM PST SUNDAY",
+    "truth": "2026-12-21T05:00:00.000Z",
+    "heedline": "2026-12-20T03:00:00-08:00",
+    "ends": "2026-12-20T03:00:00-08:00",
+    "expires": "2026-12-19T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.b1e7a016cbeae0a802ccac6634e0393116449fe4.004.1",
+    "event": "Hazardous Seas Warning",
+    "text": "HAZARDOUS SEAS WARNING REMAINS IN EFFECT UNTIL 10 AM PST SATURDAY... ...STORM WARNING REMAINS IN EFFECT FROM 1 AM TO 5 PM PST SUNDAY",
+    "truth": "2026-12-21T01:00:00.000Z",
+    "heedline": "2026-12-19T10:00:00-08:00",
+    "ends": "2026-12-19T10:00:00-08:00",
+    "expires": "2026-12-19T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.b1e7a016cbeae0a802ccac6634e0393116449fe4.001.3",
+    "event": "Small Craft Advisory",
+    "text": "HAZARDOUS SEAS WARNING IN EFFECT UNTIL 10 AM PST SATURDAY... ...SMALL CRAFT ADVISORY IN EFFECT FROM 10 AM SATURDAY TO 6 AM PST SUNDAY... ...GALE WARNING REMAINS",
+    "truth": "2026-12-21T07:00:00.000Z",
+    "heedline": "2026-12-20T06:00:00-08:00",
+    "ends": "2026-12-20T06:00:00-08:00",
+    "expires": "2026-12-19T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.b1e7a016cbeae0a802ccac6634e0393116449fe4.002.2",
+    "event": "Hazardous Seas Warning",
+    "text": "HAZARDOUS SEAS WARNING IN EFFECT UNTIL 10 AM PST SATURDAY... ...SMALL CRAFT ADVISORY IN EFFECT FROM 10 AM SATURDAY TO 6 AM PST SUNDAY... ...GALE WARNING REMAINS",
+    "truth": "2026-12-21T07:00:00.000Z",
+    "heedline": "2026-12-19T10:00:00-08:00",
+    "ends": "2026-12-19T10:00:00-08:00",
+    "expires": "2026-12-19T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.b1e7a016cbeae0a802ccac6634e0393116449fe4.003.1",
+    "event": "Hazardous Seas Warning",
+    "text": "HAZARDOUS SEAS WARNING REMAINS IN EFFECT UNTIL 10 AM PST SATURDAY... ...STORM WARNING REMAINS IN EFFECT FROM 1 AM TO 5 PM PST SUNDAY",
+    "truth": "2026-12-21T01:00:00.000Z",
+    "heedline": "2026-12-19T10:00:00-08:00",
+    "ends": "2026-12-19T10:00:00-08:00",
+    "expires": "2026-12-19T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.b1e7a016cbeae0a802ccac6634e0393116449fe4.001.2",
+    "event": "Hazardous Seas Warning",
+    "text": "HAZARDOUS SEAS WARNING IN EFFECT UNTIL 10 AM PST SATURDAY... ...SMALL CRAFT ADVISORY IN EFFECT FROM 10 AM SATURDAY TO 6 AM PST SUNDAY... ...GALE WARNING REMAINS",
+    "truth": "2026-12-21T07:00:00.000Z",
+    "heedline": "2026-12-19T10:00:00-08:00",
+    "ends": "2026-12-19T10:00:00-08:00",
+    "expires": "2026-12-19T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.b1e7a016cbeae0a802ccac6634e0393116449fe4.002.3",
+    "event": "Small Craft Advisory",
+    "text": "HAZARDOUS SEAS WARNING IN EFFECT UNTIL 10 AM PST SATURDAY... ...SMALL CRAFT ADVISORY IN EFFECT FROM 10 AM SATURDAY TO 6 AM PST SUNDAY... ...GALE WARNING REMAINS",
+    "truth": "2026-12-21T07:00:00.000Z",
+    "heedline": "2026-12-20T06:00:00-08:00",
+    "ends": "2026-12-20T06:00:00-08:00",
+    "expires": "2026-12-19T05:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.57e956146cedd5caa62933c738f414683f905412.001.2",
+    "event": "Gale Watch",
+    "text": "GALE WATCH REMAINS IN EFFECT FROM SATURDAY AFTERNOON THROUGH LATE SATURDAY NIGHT... ...SMALL CRAFT ADVISORY WILL EXPIRE AT 10 PM EST THIS EVENING",
+    "truth": "2026-12-19T03:00:00.000Z",
+    "heedline": "2026-12-20T05:00:00-05:00",
+    "ends": "2026-12-20T05:00:00-05:00",
+    "expires": "2026-12-19T10:15:00-05:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.448b4b33bd3792e22e90d908232225f858e22126.001.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 10 AM EST /9 AM CST/ SATURDAY TO 4 AM EST /3 AM CST/ SUNDAY",
+    "truth": "2026-12-19T09:00:00.000Z",
+    "heedline": "2026-12-20T04:00:00-05:00",
+    "ends": "2026-12-20T04:00:00-05:00",
+    "expires": "2026-12-19T05:45:00-05:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.35ff15c0d7381a64a1e31c09c7a870977951a3fd.001.3",
+    "event": "Storm Watch",
+    "text": "HAZARDOUS SEAS WARNING NOW IN EFFECT UNTIL 1 AM PST SUNDAY... ...STORM WATCH IN EFFECT FROM LATE SATURDAY NIGHT THROUGH SUNDAY EVENING... ...GALE WARNING IS UPG",
+    "truth": "2026-12-20T09:00:00.000Z",
+    "heedline": "2026-12-20T22:00:00-08:00",
+    "ends": "2026-12-20T22:00:00-08:00",
+    "expires": "2026-12-19T11:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.e34204e38b35f5bd14e4248dcad4eac71aeee521.001.3",
+    "event": "Rip Current Statement",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 6 PM AST SATURDAY... ...HIGH RIP CURRENT RISK REMAINS IN EFFECT THROUGH SUNDAY AFTERNOON... ...COASTAL FLOOD ADVISORY",
+    "truth": "2026-12-19T22:00:00.000Z",
+    "heedline": "2026-12-20T18:00:00-04:00",
+    "ends": "2026-12-20T18:00:00-04:00",
+    "expires": "2026-12-19T06:00:00-04:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.e34204e38b35f5bd14e4248dcad4eac71aeee521.003.2",
+    "event": "Rip Current Statement",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 6 AM AST SATURDAY... ...HIGH RIP CURRENT RISK REMAINS IN EFFECT THROUGH SUNDAY AFTERNOON",
+    "truth": "2026-12-19T10:00:00.000Z",
+    "heedline": "2026-12-20T18:00:00-04:00",
+    "ends": "2026-12-20T18:00:00-04:00",
+    "expires": "2026-12-19T06:00:00-04:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.e34204e38b35f5bd14e4248dcad4eac71aeee521.002.2",
+    "event": "Rip Current Statement",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 6 PM AST SATURDAY... ...HIGH RIP CURRENT RISK REMAINS IN EFFECT THROUGH SUNDAY AFTERNOON",
+    "truth": "2026-12-19T22:00:00.000Z",
+    "heedline": "2026-12-20T18:00:00-04:00",
+    "ends": "2026-12-20T18:00:00-04:00",
+    "expires": "2026-12-19T06:00:00-04:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.5660de6d735be6d9e67885644bcdda4fb61d2aa2.001.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL MIDNIGHT AST SATURDAY NIGHT",
+    "truth": "2026-12-19T04:00:00.000Z",
+    "heedline": "2026-12-20T00:00:00-04:00",
+    "ends": "2026-12-20T00:00:00-04:00",
+    "expires": "2026-12-19T06:00:00-04:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.468f41a8857422bb997a3a4af8114b094e40f400.002.1",
+    "event": "Small Craft Advisory",
+    "text": "SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 4 AM EST /3 AM CST/ SATURDAY TO 7 AM EST /6 AM CST/ SUNDAY",
+    "truth": "2026-12-19T12:00:00.000Z",
+    "heedline": "2026-12-20T07:00:00-05:00",
+    "ends": "2026-12-20T07:00:00-05:00",
+    "expires": "2026-12-19T10:30:00-05:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.d54deb34aede5b1739f5480ea0fa7248fe5f3b8d.002.2",
+    "event": "Coastal Flood Watch",
+    "text": "COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 5 AM SATURDAY TO NOON PST WEDNESDAY... ...COASTAL FLOOD WATCH REMAINS IN EFFECT FROM WEDNESDAY AFTERNOON THROUGH S",
+    "truth": "2026-12-23T20:00:00.000Z",
+    "heedline": "2026-12-26T15:00:00-08:00",
+    "ends": "2026-12-26T15:00:00-08:00",
+    "expires": "2026-12-19T12:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.d54deb34aede5b1739f5480ea0fa7248fe5f3b8d.001.3",
+    "event": "Coastal Flood Watch",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL MIDNIGHT PST SATURDAY NIGHT... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 5 AM SATURDAY TO NOON PST WEDNESDAY..",
+    "truth": "2026-12-23T20:00:00.000Z",
+    "heedline": "2026-12-26T15:00:00-08:00",
+    "ends": "2026-12-26T15:00:00-08:00",
+    "expires": "2026-12-19T12:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.d54deb34aede5b1739f5480ea0fa7248fe5f3b8d.001.1",
+    "event": "High Surf Advisory",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL MIDNIGHT PST SATURDAY NIGHT... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 5 AM SATURDAY TO NOON PST WEDNESDAY..",
+    "truth": "2026-12-23T20:00:00.000Z",
+    "heedline": "2026-12-20T00:00:00-08:00",
+    "ends": "2026-12-20T00:00:00-08:00",
+    "expires": "2026-12-19T12:00:00-08:00"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.d54deb34aede5b1739f5480ea0fa7248fe5f3b8d.003.2",
+    "event": "Coastal Flood Advisory",
+    "text": "HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL MIDNIGHT PST SATURDAY NIGHT... ...COASTAL FLOOD ADVISORY REMAINS IN EFFECT FROM 4 AM SUNDAY TO 3 PM PST SATURDAY",
+    "truth": "2026-12-19T23:00:00.000Z",
+    "heedline": "2026-12-26T15:00:00-08:00",
+    "ends": "2026-12-26T15:00:00-08:00",
+    "expires": "2026-12-19T12:00:00-08:00"
+   }
+  ]
+ },
+ "wea": {
+  "n": 26,
+  "right": 23,
+  "misses": [
+   {
+    "id": "urn:oid:2.49.0.1.840.0.bc26886d9baeb23f558045d6db1f31b06d43f649.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "cmam": "NWS:DESTRUCTIVE WIND STORM in this area til 330 PM CST. Take shelter now. Check media.",
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.bebeae80d842b50cc05e51767bd56ac64ff50ebe.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "cmam": "NWS:DESTRUCTIVE WIND STORM in this area til 345 PM CST. Take shelter now. Check media.",
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0550f206256368833c6b38892e14eda6bfb9724e.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "cmam": "NWS:DESTRUCTIVE WIND STORM in this area til 415 PM CST. Take shelter now. Check media.",
+    "chosen": "Severe Thunderstorm Warning"
+   }
+  ]
+ },
+ "level": {
+  "n": 205,
+  "right": 194,
+  "misses": [
+   {
+    "id": "urn:oid:2.49.0.1.840.0.bc26886d9baeb23f558045d6db1f31b06d43f649.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "expected": null,
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.9865908df41b081dd24cba195f5ef12d8685e916.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "expected": null,
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.bebeae80d842b50cc05e51767bd56ac64ff50ebe.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "expected": null,
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.bd14be802c92876cb346b0741b9114294e35e1d9.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "expected": null,
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.418e517668b01c18319e9e04b8afff8ba1656e24.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "expected": null,
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.c2072490d04f94d9cad7166c4578688c6b41d5bc.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "expected": null,
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.717ad023f92730cd28bec5a0aa860483943837a4.002.1",
+    "event": "Severe Thunderstorm Warning",
+    "expected": null,
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.0550f206256368833c6b38892e14eda6bfb9724e.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "expected": null,
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.497d5a628bda20c56a3dcec53fef0b907aef2ca8.002.1",
+    "event": "Severe Thunderstorm Warning",
+    "expected": null,
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.553fe8b8784d2c26e7d96fc6e2ce9422b09bb4d3.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "expected": null,
+    "chosen": "Severe Thunderstorm Warning"
+   },
+   {
+    "id": "urn:oid:2.49.0.1.840.0.2e1e243e366357aacae77ab8ca2abc38221b54e8.001.1",
+    "event": "Severe Thunderstorm Warning",
+    "expected": null,
+    "chosen": "Severe Thunderstorm Warning"
+   }
+  ]
+ },
+ "fills": {
+  "alerts": 106,
+  "renders": 1590,
+  "complete": 1590,
+  "problems": []
+ },
+ "sections": {
+  "structured": 6585,
+  "complete": 6585,
+  "misses": []
+ },
+ "by_template": {
+  "Flash Flood Warning": 1,
+  "Snow Squall Warning": 43,
+  "Dust Storm Warning": 7,
+  "Severe Thunderstorm Warning": 11,
+  "Tornado Warning": 44
+ },
+ "summary": {
+  "time": "4693/6042 (77.7%); expires baseline 1241/6042 (20.5%); no parseable time: 2399",
+  "wea": "23/26",
+  "level": "194/205",
+  "fills": "1590/1590 renders across 106 alerts",
+  "sections": "6585/6585"
+ }
+}

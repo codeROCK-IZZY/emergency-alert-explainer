@@ -1,0 +1,136 @@
+{
+ "split": "test",
+ "time": {
+  "misses": 1349,
+  "multi_hazard_headline": 1225,
+  "single": 124,
+  "by_event": {
+   "Small Craft Advisory": 387,
+   "Hazardous Seas Warning": 45,
+   "Cold Weather Advisory": 37,
+   "Beach Hazards Statement": 22,
+   "Coastal Flood Watch": 37,
+   "High Surf Advisory": 44,
+   "Gale Watch": 105,
+   "High Surf Warning": 7,
+   "Storm Watch": 23,
+   "Rip Current Statement": 35,
+   "Coastal Flood Advisory": 72,
+   "Freeze Warning": 46,
+   "High Wind Warning": 42,
+   "Winter Storm Warning": 29,
+   "Winter Storm Watch": 6,
+   "Winter Weather Advisory": 38,
+   "Gale Warning": 177,
+   "Wind Advisory": 65,
+   "Coastal Flood Warning": 11,
+   "Dense Fog Advisory": 22,
+   "Storm Warning": 30,
+   "Extreme Cold Watch": 8,
+   "Blizzard Warning": 2,
+   "High Wind Watch": 6,
+   "Freeze Watch": 26,
+   "Blowing Dust Advisory": 15,
+   "Air Quality Alert": 2,
+   "Frost Advisory": 3,
+   "Extreme Cold Warning": 5,
+   "Lake Wind Advisory": 1,
+   "Coastal Flood Statement": 1
+  }
+ },
+ "template_alerts_time": {
+  "n": 87,
+  "heedline": 87,
+  "expires": 68
+ },
+ "level_and_wea_misses": [
+  {
+   "id": "urn:oid:2.49.0.1.840.0.bc26886d9baeb23f558045d6db1f31b06d43f649.001.1",
+   "event": "Severe Thunderstorm Warning",
+   "chosen": "Severe Thunderstorm Warning",
+   "thunderstormDamageThreat": "DESTRUCTIVE",
+   "wea_text": "NWS:DESTRUCTIVE WIND STORM in this area til 330 PM CST. Take shelter now. Check media.",
+   "description_mentions": "DESTRUCTIVE STORM FOR TURKEY AND CENTRAL HALL COUNT"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.9865908df41b081dd24cba195f5ef12d8685e916.001.1",
+   "event": "Severe Thunderstorm Warning",
+   "chosen": "Severe Thunderstorm Warning",
+   "thunderstormDamageThreat": "DESTRUCTIVE",
+   "wea_text": null,
+   "description_mentions": "DESTRUCTIVE STORM FOR TURKEY, LESLEY, MEMPHIS, AND "
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.bebeae80d842b50cc05e51767bd56ac64ff50ebe.001.1",
+   "event": "Severe Thunderstorm Warning",
+   "chosen": "Severe Thunderstorm Warning",
+   "thunderstormDamageThreat": "DESTRUCTIVE",
+   "wea_text": "NWS:DESTRUCTIVE WIND STORM in this area til 345 PM CST. Take shelter now. Check media.",
+   "description_mentions": "DESTRUCTIVE STORM FOR CHILDRESS, ESTELLINE, MEMPHIS"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.bd14be802c92876cb346b0741b9114294e35e1d9.001.1",
+   "event": "Severe Thunderstorm Warning",
+   "chosen": "Severe Thunderstorm Warning",
+   "thunderstormDamageThreat": "DESTRUCTIVE",
+   "wea_text": null,
+   "description_mentions": "DESTRUCTIVE STORM FOR MEMPHIS AND ESTELLINE"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.418e517668b01c18319e9e04b8afff8ba1656e24.001.1",
+   "event": "Severe Thunderstorm Warning",
+   "chosen": "Severe Thunderstorm Warning",
+   "thunderstormDamageThreat": "DESTRUCTIVE",
+   "wea_text": null,
+   "description_mentions": "DESTRUCTIVE STORM FOR CHILDRESS, ESTELLINE, MEMPHIS"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.c2072490d04f94d9cad7166c4578688c6b41d5bc.001.1",
+   "event": "Severe Thunderstorm Warning",
+   "chosen": "Severe Thunderstorm Warning",
+   "thunderstormDamageThreat": "DESTRUCTIVE",
+   "wea_text": null,
+   "description_mentions": "DESTRUCTIVE STORM FOR MEMPHIS AND ESTELLINE"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.717ad023f92730cd28bec5a0aa860483943837a4.002.1",
+   "event": "Severe Thunderstorm Warning",
+   "chosen": "Severe Thunderstorm Warning",
+   "thunderstormDamageThreat": "DESTRUCTIVE",
+   "wea_text": null,
+   "description_mentions": "DESTRUCTIVE STORMS FOR CHILDRESS, ESTELLINE, MEMPHI"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.0550f206256368833c6b38892e14eda6bfb9724e.001.1",
+   "event": "Severe Thunderstorm Warning",
+   "chosen": "Severe Thunderstorm Warning",
+   "thunderstormDamageThreat": "DESTRUCTIVE",
+   "wea_text": "NWS:DESTRUCTIVE WIND STORM in this area til 415 PM CST. Take shelter now. Check media.",
+   "description_mentions": "DESTRUCTIVE STORMS FOR HOLLIS, ALTUS, MANGUM, AND\nS"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.497d5a628bda20c56a3dcec53fef0b907aef2ca8.002.1",
+   "event": "Severe Thunderstorm Warning",
+   "chosen": "Severe Thunderstorm Warning",
+   "thunderstormDamageThreat": "DESTRUCTIVE",
+   "wea_text": null,
+   "description_mentions": "DESTRUCTIVE STORMS FOR CHILDRESS COUNTY"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.553fe8b8784d2c26e7d96fc6e2ce9422b09bb4d3.001.1",
+   "event": "Severe Thunderstorm Warning",
+   "chosen": "Severe Thunderstorm Warning",
+   "thunderstormDamageThreat": "DESTRUCTIVE",
+   "wea_text": null,
+   "description_mentions": "DESTRUCTIVE STORMS FOR CHILDRESS COUNTY"
+  },
+  {
+   "id": "urn:oid:2.49.0.1.840.0.2e1e243e366357aacae77ab8ca2abc38221b54e8.001.1",
+   "event": "Severe Thunderstorm Warning",
+   "chosen": "Severe Thunderstorm Warning",
+   "thunderstormDamageThreat": "DESTRUCTIVE",
+   "wea_text": null,
+   "description_mentions": "DESTRUCTIVE STORMS FOR CHILDRESS COUNTY"
+  }
+ ]
+}
